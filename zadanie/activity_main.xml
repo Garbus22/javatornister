@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_height="match_parent"
+    android:layout_width="match_parent"
+    android:id="@+id/main"
+    android:padding="24dp">
+
+    <TextView
+        android:gravity="center"
+        android:text="Sortowanie liczb"
+        android:textSize="28sp"
+        android:layout_height="wrap_content"
+        android:layout_width="match_parent" />
+
+    <TextView
+        android:textSize="16sp"
+        android:text="Podaj 10 liczb całkowitych"
+        android:layout_marginTop="24dp"
+        android:layout_height="wrap_content"
+        android:layout_width="wrap_content" />
+
+    <EditText
+        android:hint="Np. 5, 12, 3, 8, 20, 1, 15, 7, 10, 4"
+        android:inputType="text"
+        android:id="@+id/editLiczby"
+        android:layout_height="wrap_content"
+        android:layout_width="match_parent" />
+
+    <Button
+        android:text="Sortuj"
+        android:layout_marginTop="16dp"
+        android:id="@+id/btnSortuj"
+        android:layout_height="wrap_content"
+        android:layout_width="match_parent" />
+
+    <Button
+        android:text="Wyczyść"
+        android:id="@+id/btnWyczysc"
+        android:layout_height="wrap_content"
+        android:layout_width="match_parent" />
+
+    <TextView
+        android:textSize="18sp"
+        android:text="Wynik sortowania:"
+        android:layout_marginTop="16dp"
+        android:layout_height="wrap_content"
+        android:layout_width="wrap_content" />
+
+    <TextView
+        android:textSize="18sp"
+        android:id="@+id/txtWynik"
+        android:layout_height="wrap_content"
+        android:layout_width="match_parent" />
+
+    <TextView
+        android:textSize="16sp"
+        android:textColor="#FF0000"
+        android:layout_marginTop="16dp"
+        android:id="@+id/txtBlad"
+        android:layout_height="wrap_content"
+        android:layout_width="match_parent" />
+
+</LinearLayout>
